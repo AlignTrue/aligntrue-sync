@@ -1,10 +1,5 @@
 import { getAlignStore, hasKvEnv } from "@/lib/aligns/storeFactory";
-import {
-  buildDescription,
-  buildInstallCommand,
-  buildOgImageResponse,
-  generateOgImage,
-} from "@/lib/og/generate";
+import { buildOgImageResponse, generateOgImage } from "@/lib/og/generate";
 import { getOgMetadata, putOgImage } from "@/lib/og/storage";
 
 export const runtime = "nodejs";
@@ -74,5 +69,3 @@ export async function GET(
     return Response.redirect(`${BASE_URL}/aligntrue-og-image.png`, 302);
   }
 }
-
-export { buildDescription, buildInstallCommand };

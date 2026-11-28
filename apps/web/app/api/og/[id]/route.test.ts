@@ -169,7 +169,7 @@ describe("GET /api/og/[id]", () => {
   it("uses fallback description when description matches title", async () => {
     const record = makeRecord({ title: "Same", description: "Same" });
     getMock.mockResolvedValueOnce(record);
-    const { buildDescription } = await import("./route");
+    const { buildDescription } = await import("@/lib/og/generate");
 
     const result = buildDescription(record.title, record.description);
     expect(result).toBe("Try these rules to guide your AI");
@@ -178,7 +178,7 @@ describe("GET /api/og/[id]", () => {
 
 describe("helper utilities", () => {
   it("buildInstallCommand returns npx init command with id", async () => {
-    const { buildInstallCommand } = await import("./route");
+    const { buildInstallCommand } = await import("@/lib/og/generate");
     expect(buildInstallCommand("abc123defgh")).toBe(
       "npx aligntrue abc123defgh",
     );

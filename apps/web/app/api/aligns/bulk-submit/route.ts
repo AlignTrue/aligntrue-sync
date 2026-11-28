@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 import { addRuleToPack } from "@/lib/aligns/relationships";
 import { getAlignStore } from "@/lib/aligns/storeFactory";
-import { alignIdFromNormalizedUrl } from "@/lib/aligns/normalize";
+import { alignIdFromNormalizedUrl } from "@/lib/aligns/align-id";
 import { rateLimit, hashString } from "@/lib/aligns/submit-helpers";
 import {
   BULK_IMPORT_MAX_URLS,

@@ -1,9 +1,6 @@
 import { describe, expect, it } from "vitest";
-import {
-  alignIdFromNormalizedUrl,
-  githubBlobToRawUrl,
-  normalizeGitUrl,
-} from "./normalize";
+import { alignIdFromNormalizedUrl } from "./align-id";
+import { githubBlobToRawUrl, normalizeGitUrl } from "./normalize";
 
 describe("normalizeGitUrl", () => {
   it("normalizes GitHub blob URLs", () => {
