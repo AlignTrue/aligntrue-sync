@@ -39,7 +39,7 @@ import {
 import { RuleSettingsBadges } from "./RuleSettingsBadges";
 
 const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.ai";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.dev";
 
 const EMPTY_PACK_FILES: CachedPackFile[] = [];
 

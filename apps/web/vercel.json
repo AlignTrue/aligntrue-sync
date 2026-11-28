@@ -11,15 +11,15 @@
   "rewrites": [
     {
       "source": "/docs",
-      "destination": "https://docs.sync.aligntrue.ai/docs"
+      "destination": "https://docs.sync.aligntrue.dev/docs"
     },
     {
       "source": "/docs/:path+",
-      "destination": "https://docs.sync.aligntrue.ai/docs/:path+"
+      "destination": "https://docs.sync.aligntrue.dev/docs/:path+"
     },
     {
       "source": "/_pagefind/:path*",
-      "destination": "https://docs.sync.aligntrue.ai/_pagefind/:path*"
+      "destination": "https://docs.sync.aligntrue.dev/_pagefind/:path*"
     }
   ],
   "redirects": [

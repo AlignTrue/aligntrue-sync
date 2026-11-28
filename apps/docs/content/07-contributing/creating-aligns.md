@@ -285,7 +285,7 @@ We have zero tolerance for harassment, discrimination, or hostile behavior.
 
 Stuck? Here's how to get help:
 
-- **Documentation**: Read the full docs at [aligntrue.ai/docs](/docs)
+- **Documentation**: Read the full docs at [sync.aligntrue.dev/docs](/docs)
   - [Schema validation](https://github.com/AlignTrue/aligntrue-sync/tree/main/packages/schema) - IR validation and type definitions
   - [Canonicalization](https://github.com/AlignTrue/aligntrue-sync/tree/main/packages/schema/src/canonicalize.ts) - Deterministic hashing
 

@@ -10,7 +10,7 @@ import { getOgMetadata, putOgImage } from "@/lib/og/storage";
 export const runtime = "nodejs";
 
 const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.ai";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.dev";
 
 const store = getAlignStore();
 

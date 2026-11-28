@@ -107,6 +107,7 @@ export async function POST(req: Request) {
     }
 
     const hashInput = `${title}:${successIds.map((s) => s.id).join("|")}`;
+    // Keep the original hash input so existing pack IDs remain stable.
     const syntheticUrl = `https://sync.aligntrue.ai/catalog/${hashString(hashInput)}`;
     const id = alignIdFromNormalizedUrl(syntheticUrl);
     const now = new Date().toISOString();

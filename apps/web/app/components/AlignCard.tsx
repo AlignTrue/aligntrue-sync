@@ -8,7 +8,7 @@ import { useCopyToClipboard } from "@/lib/useCopyToClipboard";
 import type { AlignSummary } from "@/lib/aligns/transforms";
 
 const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.ai";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.dev";
 
 type AlignCardProps = {
   align: AlignSummary;
