@@ -8,7 +8,7 @@
 import { join } from "path";
 import { existsSync, readdirSync, readFileSync } from "fs";
 import micromatch from "micromatch";
-import yaml from "js-yaml";
+import { load as loadYaml } from "js-yaml";
 import type { RemotesConfig, RemoteDestination } from "../config/types.js";
 import type {
   ScopedFile,
@@ -62,7 +62,7 @@ function parseFrontmatter(
     return undefined;
   }
   try {
-    return yaml.load(match[1]) as Record<string, unknown>;
+    return loadYaml(match[1]) as Record<string, unknown>;
   } catch {
     return undefined;
   }
