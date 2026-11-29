@@ -20,8 +20,13 @@ describe("catalog-resolver", () => {
       expect(isCatalogId("abc123defgh")).toBe(true);
     });
 
-    it("returns true for catalog URL", () => {
-      expect(isCatalogId("https://sync.aligntrue.ai/a/abc123defgh")).toBe(true);
+    it.each([
+      "https://sync.aligntrue.dev/a/abc123defgh",
+      "https://sync.aligntrue.ai/a/abc123defgh",
+      "https://aligntrue.ai/a/abc123defgh",
+    ])("recognizes and extracts the ID from %s", (url) => {
+      expect(isCatalogId(url)).toBe(true);
+      expect(extractCatalogId(url)).toBe("abc123defgh");
     });
 
     it("returns false for near-miss lengths", () => {
