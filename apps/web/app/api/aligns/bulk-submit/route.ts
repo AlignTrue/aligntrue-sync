@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 import { addRuleToPack } from "@/lib/aligns/relationships";
 import { getAlignStore } from "@/lib/aligns/storeFactory";
-import { alignIdFromNormalizedUrl } from "@/lib/aligns/normalize";
+import { alignIdFromNormalizedUrl } from "@/lib/aligns/align-id";
 import { rateLimit, hashString } from "@/lib/aligns/submit-helpers";
 import {
   BULK_IMPORT_MAX_URLS,
@@ -107,6 +107,7 @@ export async function POST(req: Request) {
     }
 
     const hashInput = `${title}:${successIds.map((s) => s.id).join("|")}`;
+    // Keep the original hash input so existing pack IDs remain stable.
     const syntheticUrl = `https://sync.aligntrue.ai/catalog/${hashString(hashInput)}`;
     const id = alignIdFromNormalizedUrl(syntheticUrl);
     const now = new Date().toISOString();

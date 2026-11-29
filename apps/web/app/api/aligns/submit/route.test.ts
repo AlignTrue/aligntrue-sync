@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { alignIdFromNormalizedUrl } from "../../../../lib/aligns/normalize";
+import { alignIdFromNormalizedUrl } from "../../../../lib/aligns/align-id";
 import type { AlignRecord } from "../../../../lib/aligns/types";
 import { POST } from "./route";
 

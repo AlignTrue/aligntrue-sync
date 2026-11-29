@@ -29,7 +29,7 @@ describe("sitemap.xml", () => {
 
     // Should have docs homepage
     const baseUrl =
-      process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.ai";
+      process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.dev";
     const docsBaseUrl = `${baseUrl}/docs`;
 
     expect(locs).toContain(docsBaseUrl);
@@ -119,7 +119,7 @@ describe("robots.txt", () => {
 
     // Should reference sitemap.xml
     const baseUrl =
-      process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.ai";
+      process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.dev";
     expect(text).toContain(`Sitemap: ${baseUrl}/sitemap.xml`);
 
     // Verify Content-Type header

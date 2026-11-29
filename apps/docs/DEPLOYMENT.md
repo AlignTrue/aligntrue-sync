@@ -6,8 +6,8 @@ This guide covers deploying the AlignTrue documentation site to Vercel.
 
 Two Vercel projects:
 
-- `apps/web` → **aligntrue.ai** (marketing + catalog). It proxies `/docs/*` to the docs site via rewrite.
-- `apps/docs` → **docs.aligntrue.ai** (documentation). Serves `/` and `/docs/*`, plus `/sitemap.xml` and `/robots.txt`.
+- `apps/web` → **sync.aligntrue.dev** (marketing + catalog). It proxies `/docs/*` to the docs site via rewrite.
+- `apps/docs` → **docs.sync.aligntrue.dev** (documentation). Serves `/` and `/docs/*`, plus `/sitemap.xml` and `/robots.txt`.
 
 ## Vercel Project Configuration
 
@@ -27,7 +27,7 @@ Set these in Vercel Dashboard → Settings → Environment Variables:
 #### Production
 
 ```
-NEXT_PUBLIC_SITE_URL=https://sync.aligntrue.ai
+NEXT_PUBLIC_SITE_URL=https://sync.aligntrue.dev
 NEXT_PUBLIC_GA_ID=G-XXXXXXXXXX  # Optional, for Google Analytics
 ```
 
@@ -88,23 +88,23 @@ curl http://localhost:3000/robots.txt
 
 ```bash
 # 1. Docs domain responds
-curl -I https://docs.sync.aligntrue.ai
+curl -I https://docs.sync.aligntrue.dev
 
 # 2. Docs section loads
-curl -I https://docs.sync.aligntrue.ai/docs
+curl -I https://docs.sync.aligntrue.dev/docs
 
 # 3. Sitemap is accessible and includes docs
-curl https://docs.sync.aligntrue.ai/sitemap.xml | grep -E "<loc>|</loc>" | head -20
+curl https://docs.sync.aligntrue.dev/sitemap.xml | grep -E "<loc>|</loc>" | head -20
 
 # 4. Robots.txt points to sitemap
-curl https://docs.sync.aligntrue.ai/robots.txt
+curl https://docs.sync.aligntrue.dev/robots.txt
 
 # 5. Security headers are present
-curl -I https://docs.sync.aligntrue.ai | grep -E "X-Frame-Options|X-Content-Type-Options|Strict-Transport-Security"
+curl -I https://docs.sync.aligntrue.dev | grep -E "X-Frame-Options|X-Content-Type-Options|Strict-Transport-Security"
 
 # 6. Assets are accessible
-curl -I https://docs.sync.aligntrue.ai/aligntrue-og-image.png
-curl -I https://docs.sync.aligntrue.ai/favicon.ico
+curl -I https://docs.sync.aligntrue.dev/aligntrue-og-image.png
+curl -I https://docs.sync.aligntrue.dev/favicon.ico
 ```
 
 ## Security Headers
@@ -146,8 +146,8 @@ The site includes the following security headers (configured in `vercel.json`):
 
 This repo now runs two active apps:
 
-- `apps/web` serves the marketing site and catalog at `aligntrue.ai` and rewrites `/docs/*` to `docs.aligntrue.ai`.
-- `apps/docs` serves documentation at `docs.aligntrue.ai` with `/docs/*`, `/sitemap.xml`, and `/robots.txt`.
+- `apps/web` serves the marketing site and catalog at `sync.aligntrue.dev` and rewrites `/docs/*` to `docs.sync.aligntrue.dev`.
+- `apps/docs` serves documentation at `docs.sync.aligntrue.dev` with `/docs/*`, `/sitemap.xml`, and `/robots.txt`.
 
 ## Related Files
 

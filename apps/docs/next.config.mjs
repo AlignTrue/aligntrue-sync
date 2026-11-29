@@ -16,7 +16,7 @@ export default withNextra({
   output: "export",
   assetPrefix:
     process.env.VERCEL_ENV === "production"
-      ? "https://docs.sync.aligntrue.ai"
+      ? "https://docs.sync.aligntrue.dev"
       : undefined,
   reactStrictMode: true,
   // Transpile workspace packages that export TypeScript source directly

@@ -1,9 +1,7 @@
 import { getAlignStore, hasKvEnv } from "@/lib/aligns/storeFactory";
 import { extractMetadata } from "@/lib/aligns/metadata";
-import {
-  alignIdFromNormalizedUrl,
-  normalizeGitUrl,
-} from "@/lib/aligns/normalize";
+import { alignIdFromNormalizedUrl } from "@/lib/aligns/align-id";
+import { normalizeGitUrl } from "@/lib/aligns/normalize";
 import { hasAllowedExtension } from "@/lib/aligns/url-validation";
 import {
   fetchWithLimit,

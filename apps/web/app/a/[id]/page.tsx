@@ -12,7 +12,7 @@ import { notFound } from "next/navigation";
 import { fetchPackContent } from "@/lib/aligns/pack-content";
 
 const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.ai";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.dev";
 const FAILURE_THRESHOLD = 3;
 
 export const dynamic = "force-dynamic";

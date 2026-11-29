@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    url: "https://sync.aligntrue.ai/catalog",
+    url: "https://sync.aligntrue.dev/catalog",
     images: [
       {
         url: "/aligntrue-og-image.png",

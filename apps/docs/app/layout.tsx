@@ -7,7 +7,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 
 const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.ai";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://sync.aligntrue.dev";
 
 export const viewport: Viewport = {
   width: "device-width",
