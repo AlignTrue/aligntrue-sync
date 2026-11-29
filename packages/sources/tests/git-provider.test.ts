@@ -45,7 +45,7 @@ vi.mock("simple-git", () => {
   };
 
   return {
-    default: vi.fn(() => mockGit),
+    simpleGit: vi.fn(() => mockGit),
     GitError: class GitError extends Error {
       constructor(message: string) {
         super(message);
@@ -55,7 +55,7 @@ vi.mock("simple-git", () => {
   };
 });
 
-import simpleGit from "simple-git";
+import { simpleGit } from "simple-git";
 
 describe("GitProvider - URL Validation", () => {
   beforeEach(() => {

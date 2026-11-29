@@ -14,7 +14,7 @@ import {
   cpSync,
   writeFileSync,
 } from "fs";
-import simpleGit, { type SimpleGit } from "simple-git";
+import { simpleGit, type SimpleGit } from "simple-git";
 import { ensureDirectoryExists } from "@aligntrue/file-utils";
 import type { RemoteDestination } from "../config/types.js";
 import type { RemotePushResult } from "./types.js";

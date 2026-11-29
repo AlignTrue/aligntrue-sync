@@ -20,7 +20,7 @@
 
 import { readFileSync, existsSync, mkdirSync, rmSync, statSync } from "fs";
 import { join } from "path";
-import simpleGit, { SimpleGit, GitError } from "simple-git";
+import { simpleGit, type SimpleGit, GitError } from "simple-git";
 import type { SourceProvider } from "./index.js";
 import type { ConsentManager } from "@aligntrue/core";
 import { checkFileSize, createIgnoreFilter } from "@aligntrue/core/performance";
